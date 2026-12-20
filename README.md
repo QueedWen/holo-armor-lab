@@ -1,5 +1,7 @@
 # HOLO ARMOR LAB
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 A J.A.R.V.I.S.-inspired, **original** 3D holographic armor proof of concept made with Three.js, TypeScript, GSAP, and MediaPipe Hand Landmarker. This is a fan-inspired prototype, not an official Marvel product. No licensed movie assets are included.
 
 ## Features
@@ -88,3 +90,7 @@ The browser and webcam must be tested on a real machine. Source was submitted fr
 - More detailed GLB/GLTF model with selectable parts
 - Voice-assisted 3D commands
 - Production deployment over HTTPS
+
+## License
+
+This project's original code and documentation are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`). Third-party dependencies remain under their respective upstream licenses.
